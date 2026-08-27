@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVPEC | Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="college-brand">
+        <a href="index.html" class="logo-link">
+            <img src="images/college-logo.png" alt="SVPEC Logo">
+        </a>
+        <div>
+            <h1>Sanketika Vidya Parishad</h1>
+            <p>Engineering College</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="add-student.html" class="active">Add Student</a>
+    </nav>
+</header>
+
+<main class="page-main">
+    <section class="page-heading">
+        <p class="section-label">STUDENT MANAGEMENT</p>
+        <h2>Add Student</h2>
+        <p>Enter the student details and add the record.</p>
+    </section>
+
+    <section class="form-card">
+        <form onsubmit="return addStudent();">
+            <label for="rollNumber">Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="Enter roll number" required>
+
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter student name" required>
+
+            <label for="department">Department</label>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="AIML">Artificial Intelligence and Machine Learning</option>
+                <option value="ECE">Electronics and Communication Engineering</option>
+                <option value="EEE">Electrical and Electronics Engineering</option>
+                <option value="MECH">Mechanical Engineering</option>
+                <option value="CIVIL">Civil Engineering</option>
+            </select>
+
+            <button type="submit" class="submit-btn">Add Student</button>
+
+            <p id="result" class="success-message"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <img src="images/college-logo.png" alt="College Logo">
+    <p>© 2026 Sanketika Vidya Parishad Engineering College</p>
+    <p>Student Management Portal</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

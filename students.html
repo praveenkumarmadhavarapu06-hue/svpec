@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVPEC | Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="college-brand">
+        <a href="index.html" class="logo-link">
+            <img src="images/college-logo.png" alt="SVPEC Logo">
+        </a>
+        <div>
+            <h1>Sanketika Vidya Parishad</h1>
+            <p>Engineering College</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="students.html" class="active">Students</a>
+        <a href="add-student.html">Add Student</a>
+    </nav>
+</header>
+
+<main class="page-main">
+    <section class="page-heading">
+        <p class="section-label">STUDENT MANAGEMENT</p>
+        <h2>Student Records</h2>
+        <p>View all students currently stored in this browser.</p>
+    </section>
+
+    <section class="table-card">
+        <div class="table-actions">
+            <h3>Student List</h3>
+            <a href="add-student.html" class="small-btn">+ Add Student</a>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll Number</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage" class="empty-message">No student records found.</p>
+    </section>
+</main>
+
+<footer>
+    <img src="images/college-logo.png" alt="College Logo">
+    <p>© 2026 Sanketika Vidya Parishad Engineering College</p>
+    <p>Student Management Portal</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    displayStudents();
+</script>
+</body>
+</html>
